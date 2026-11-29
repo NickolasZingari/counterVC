@@ -1,0 +1,10 @@
+{
+  "broker_ip": "127.0.0.1",
+  "topic": "counter/cont",
+  "port": 1883,
+  "mqtt_username": "",
+  "mqtt_password": "",
+  "camera_index": 0,
+  "draw_contours": true,
+  "exclude_border_objects": true
+}
