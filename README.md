@@ -20,7 +20,7 @@ Sistema de visão computacional em Python para captura de imagens via webcam USB
 ## Instalação
 
 ```bash
-git clone https://github.com/DrEnxofidrico/counterVC.git
+git clone https://github.com/NickolasZingari/counterVC.git
 cd counterVC
 python -m venv .venv
 source .venv/bin/activate  # No Windows: .venv\Scripts\activate
